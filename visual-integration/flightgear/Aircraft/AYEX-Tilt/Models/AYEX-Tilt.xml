@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PropertyList>
+  <path>AYEX-Tilt.ac</path>
+
+  <!-- FlightOS convention: 0 degrees is vertical thrust, 90 is forward. -->
+  <animation>
+    <type>rotate</type>
+    <object-name>NacelleLeft</object-name>
+    <object-name>PropLeft</object-name>
+    <property>/ayex/visual/tilt-left-deg</property>
+    <factor>-1</factor>
+    <center><x-m>-0.72</x-m><y-m>0.03</y-m><z-m>-0.08</z-m></center>
+    <axis><x>1</x><y>0</y><z>0</z></axis>
+  </animation>
+  <animation>
+    <type>rotate</type>
+    <object-name>NacelleRight</object-name>
+    <object-name>PropRight</object-name>
+    <property>/ayex/visual/tilt-right-deg</property>
+    <factor>-1</factor>
+    <center><x-m>0.72</x-m><y-m>0.03</y-m><z-m>-0.08</z-m></center>
+    <axis><x>1</x><y>0</y><z>0</z></axis>
+  </animation>
+
+  <animation>
+    <type>rotate</type>
+    <object-name>AileronLeft</object-name>
+    <property>/ayex/visual/aileron-left-norm</property>
+    <factor>22</factor>
+    <center><x-m>-0.62</x-m><y-m>0.015</y-m><z-m>0.20</z-m></center>
+    <axis><x>1</x><y>0</y><z>0</z></axis>
+  </animation>
+  <animation>
+    <type>rotate</type>
+    <object-name>AileronRight</object-name>
+    <property>/ayex/visual/aileron-right-norm</property>
+    <factor>-22</factor>
+    <center><x-m>0.62</x-m><y-m>0.015</y-m><z-m>0.20</z-m></center>
+    <axis><x>1</x><y>0</y><z>0</z></axis>
+  </animation>
+  <animation>
+    <type>rotate</type>
+    <object-name>Elevator</object-name>
+    <property>/ayex/visual/elevator-norm</property>
+    <factor>-24</factor>
+    <center><x-m>0</x-m><y-m>0.075</y-m><z-m>0.77</z-m></center>
+    <axis><x>1</x><y>0</y><z>0</z></axis>
+  </animation>
+  <animation>
+    <type>rotate</type>
+    <object-name>Rudder</object-name>
+    <property>/ayex/visual/rudder-norm</property>
+    <factor>25</factor>
+    <center><x-m>0</x-m><y-m>0.20</y-m><z-m>0.76</z-m></center>
+    <axis><x>0</x><y>1</y><z>0</z></axis>
+  </animation>
+</PropertyList>

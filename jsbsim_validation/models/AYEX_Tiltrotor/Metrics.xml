@@ -1,0 +1,11 @@
+<?xml version="1.0"?>
+<metrics>
+  <wingarea unit="M2">0.255</wingarea>
+  <wingspan unit="M">0.92</wingspan>
+  <chord unit="M">0.28</chord>
+  <htailarea unit="M2">0.045</htailarea><htailarm unit="M">0.42</htailarm>
+  <vtailarea unit="M2">0.030</vtailarea><vtailarm unit="M">0.42</vtailarm>
+  <location name="AERORP" unit="M"><x>0</x><y>0</y><z>0</z></location>
+  <location name="EYEPOINT" unit="M"><x>0</x><y>0</y><z>0</z></location>
+  <location name="VRP" unit="M"><x>0</x><y>0</y><z>0</z></location>
+</metrics>

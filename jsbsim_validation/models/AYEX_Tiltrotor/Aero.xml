@@ -1,0 +1,133 @@
+<?xml version="1.0"?>
+<aerodynamics>
+  <!-- The table is deliberately independent from AYEX's C++ aerodynamic code.
+       It includes 2.5 deg wing incidence and a post-stall roll-off. -->
+  <axis name="LIFT">
+    <function name="aero/force/lift_alpha">
+      <product>
+        <property>ayex/aero_gate</property>
+        <property>ayex/aero_scale</property>
+        <property>aero/qbar-area</property>
+        <table>
+          <independentVar lookup="row">aero/alpha-rad</independentVar>
+          <tableData>
+            -0.55000 -0.300000
+            -0.45000 -0.430900
+            -0.35000 -0.730900
+            -0.28000 -0.667277
+            -0.22000 -0.534920
+            -0.16000 -0.318920
+            -0.10000 -0.102920
+            -0.05000  0.077080
+             0.00000  0.347255
+             0.05000  0.630588
+             0.10000  0.869806
+             0.15000  1.059806
+             0.20000  1.103280
+             0.25000  0.983280
+             0.30000  0.816377
+             0.35000  0.597147
+             0.45000  0.350000
+             0.55000  0.350000
+          </tableData>
+        </table>
+      </product>
+    </function>
+  </axis>
+
+  <axis name="DRAG">
+    <function name="aero/force/drag_alpha">
+      <product>
+        <property>ayex/aero_gate</property>
+        <property>ayex/aero_scale</property>
+        <property>aero/qbar-area</property>
+        <table>
+          <independentVar lookup="row">aero/alpha-rad</independentVar>
+          <tableData>
+            -0.55000 0.059380
+            -0.45000 0.067225
+            -0.35000 0.095806
+            -0.28000 0.088511
+            -0.22000 0.075463
+            -0.16000 0.060340
+            -0.10000 0.052869
+            -0.05000 0.052487
+             0.00000 0.061888
+             0.05000 0.084607
+             0.10000 0.114038
+             0.15000 0.144102
+             0.20000 0.151813
+             0.25000 0.131281
+             0.30000 0.106651
+             0.35000 0.081240
+             0.45000 0.062045
+             0.55000 0.062045
+          </tableData>
+        </table>
+      </product>
+    </function>
+  </axis>
+
+  <axis name="SIDE">
+    <function name="aero/force/side">
+      <product>
+        <property>ayex/aero_gate</property>
+        <property>ayex/aero_scale</property>
+        <property>aero/qbar-area</property>
+        <sum>
+          <product><property>aero/beta-rad</property><value>-0.62</value></product>
+          <product><property>ayex/cmd/rudder</property><value>-0.10</value></product>
+        </sum>
+      </product>
+    </function>
+  </axis>
+
+  <axis name="ROLL">
+    <function name="aero/moment/roll">
+      <product>
+        <property>ayex/aero_gate</property>
+        <property>ayex/aero_scale</property>
+        <property>aero/qbar-area</property>
+        <property>metrics/bw-ft</property>
+        <sum>
+          <product><property>aero/beta-rad</property><value>0.10</value></product>
+          <product><property>velocities/p-aero-rad_sec</property><property>aero/bi2vel</property><value>-0.52</value></product>
+          <product><property>ayex/cmd/aileron</property><value>0.66</value></product>
+        </sum>
+      </product>
+    </function>
+  </axis>
+
+  <axis name="PITCH">
+    <function name="aero/moment/pitch">
+      <product>
+        <property>ayex/aero_gate</property>
+        <property>ayex/aero_scale</property>
+        <property>aero/qbar-area</property>
+        <property>metrics/cbarw-ft</property>
+        <sum>
+          <value>0.00120</value>
+          <product><property>aero/alpha-rad</property><value>-0.66</value></product>
+          <product><property>velocities/q-aero-rad_sec</property><property>aero/ci2vel</property><value>-4.60</value></product>
+          <product><property>ayex/cmd/elevator</property><value>-0.84</value></product>
+        </sum>
+      </product>
+    </function>
+  </axis>
+
+  <axis name="YAW">
+    <function name="aero/moment/yaw">
+      <product>
+        <property>ayex/aero_gate</property>
+        <property>ayex/aero_scale</property>
+        <property>aero/qbar-area</property>
+        <property>metrics/bw-ft</property>
+        <sum>
+          <product><property>aero/beta-rad</property><value>0.12</value></product>
+          <product><property>velocities/r-aero-rad_sec</property><property>aero/bi2vel</property><value>-0.34</value></product>
+          <product><property>ayex/cmd/rudder</property><value>-0.38</value></product>
+        </sum>
+      </product>
+    </function>
+  </axis>
+</aerodynamics>

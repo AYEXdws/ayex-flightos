@@ -1,0 +1,57 @@
+{
+  "date": "2026-08-27",
+  "host": {
+    "os": "macOS 26.6.2 (25G83)",
+    "architecture": "arm64"
+  },
+  "gazebo": {
+    "harmonic_formula": "1.0.0_5",
+    "sim": "8.15.0",
+    "gui": "8.4.0_38",
+    "transport_ip": "127.0.0.1",
+    "bounded_server_iterations": 100,
+    "bounded_server_result": "PASS",
+    "pose_service": "/world/ayex_visual/set_pose/blocking",
+    "measured_pose_service_seconds": 0.0027,
+    "actuator_topic": "/model/ayex_tilt/actuators",
+    "actuator_subscribers": 8
+  },
+  "visual_smoke_mission": {
+    "frames": 414,
+    "command_failures": 0,
+    "modes": [
+      "TAKEOFF",
+      "TRANSITION_FORWARD",
+      "FIXED_WING/CRUISE",
+      "TRANSITION_BACK",
+      "HOVER/LAND"
+    ]
+  },
+  "flightos_v053_jsbsim_replay": {
+    "source": "docs/v053-nominal-telemetry.csv.gz",
+    "presentation_rate_hz": 10,
+    "frames": 398,
+    "command_failures": 0,
+    "modes": [
+      "HOVER",
+      "TRANSITION_FORWARD",
+      "FIXED_WING",
+      "TRANSITION_BACK",
+      "HOVER"
+    ]
+  },
+  "joint_state_spot_check": {
+    "left_tilt_rad": 1.5707963267900533,
+    "right_tilt_rad": 1.5707963267900418,
+    "left_prop_rad_s": 400.0,
+    "right_prop_rad_s": -400.0,
+    "left_aileron_rad": -0.20000061686577111,
+    "elevator_rad": 0.1000008994002876,
+    "rudder_rad": 0.019998238529955747
+  },
+  "visual_evidence": {
+    "file": "docs/gazebo-v053.png",
+    "sha256": "8a3affc0294263501f21162a3db8a556f26d2d168b154177b91e452dd79f420e"
+  },
+  "flightos_core_modified": false
+}

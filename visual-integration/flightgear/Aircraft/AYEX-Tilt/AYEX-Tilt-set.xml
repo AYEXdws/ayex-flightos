@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PropertyList>
+  <sim>
+    <description>AYEX dual tilt-rotor VTOL visual model</description>
+    <author>AYEX integration layer</author>
+    <aircraft-version>0.1-visual</aircraft-version>
+    <status>development</status>
+    <flight-model>null</flight-model>
+    <model>
+      <path>Aircraft/AYEX-Tilt/Models/AYEX-Tilt.xml</path>
+    </model>
+  </sim>
+  <controls>
+    <flight>
+      <aileron>0</aileron>
+      <elevator>0</elevator>
+      <rudder>0</rudder>
+    </flight>
+  </controls>
+  <ayex>
+    <visual>
+      <tilt-left-deg>0</tilt-left-deg>
+      <tilt-right-deg>0</tilt-right-deg>
+      <prop-left-rpm>0</prop-left-rpm>
+      <prop-right-rpm>0</prop-right-rpm>
+      <aileron-left-norm>0</aileron-left-norm>
+      <aileron-right-norm>0</aileron-right-norm>
+      <elevator-norm>0</elevator-norm>
+      <rudder-norm>0</rudder-norm>
+      <mode>BOOT</mode>
+    </visual>
+  </ayex>
+</PropertyList>

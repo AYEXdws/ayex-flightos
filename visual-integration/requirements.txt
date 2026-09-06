@@ -1,0 +1,4 @@
+# Required by Gazebo Harmonic's in-process Python transport bindings.
+protobuf>=7.36,<8
+
+# JSBSim remains owned by the v0.5.3 source package.

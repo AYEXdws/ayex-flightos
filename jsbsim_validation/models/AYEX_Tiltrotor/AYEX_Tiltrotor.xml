@@ -1,0 +1,31 @@
+<?xml version="1.0"?>
+<fdm_config name="AYEX_Tiltrotor" version="2.0" release="ALPHA">
+  <fileheader>
+    <author>AYEX VTOL project</author>
+    <description>Independent JSBSim 6-DoF cross-validation plant for FlightOS v0.5.3; not flight-certified.</description>
+  </fileheader>
+  <metrics file="Metrics.xml"/>
+  <mass_balance file="Mass.xml"/>
+  <ground_reactions file="Gear.xml"/>
+  <external_reactions>
+    <!-- JSBSim locations use structural coordinates: X aft, Y right, Z up. -->
+    <force name="left_rotor" frame="BODY">
+      <location unit="M"><x>0.00</x><y>-0.40</y><z>0.08</z></location>
+      <direction><x>0</x><y>0</y><z>-1</z></direction>
+    </force>
+    <force name="right_rotor" frame="BODY">
+      <location unit="M"><x>0.00</x><y>0.40</y><z>0.08</z></location>
+      <direction><x>0</x><y>0</y><z>-1</z></direction>
+    </force>
+    <moment name="roll_disturbance" frame="BODY">
+      <direction><x>1</x><y>0</y><z>0</z></direction>
+    </moment>
+    <moment name="pitch_disturbance" frame="BODY">
+      <direction><x>0</x><y>1</y><z>0</z></direction>
+    </moment>
+    <moment name="yaw_disturbance" frame="BODY">
+      <direction><x>0</x><y>0</y><z>1</z></direction>
+    </moment>
+  </external_reactions>
+  <aerodynamics file="Aero.xml"/>
+</fdm_config>
